@@ -1,0 +1,44 @@
+{
+  "name": "grokbot-webhook-bridge",
+  "version": "1.0.0",
+  "description": "Serverless bridge that turns voice memos into Grok Bot webhook routine runs and returns replies to devices",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test --ext .ts",
+    "lint:fix": "eslint src test --ext .ts --fix",
+    "check": "npm run typecheck && npm run lint && npm run test",
+    "cf-typegen": "wrangler types"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "voice-assistant",
+    "grok-bot",
+    "speech-to-text",
+    "text-to-speech",
+    "webhook",
+    "iot"
+  ],
+  "author": "muralikonda",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muralikonda/grokbot-webhook-bridge"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.5.0",
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.1.0",
+    "wrangler": "^3.91.0"
+  }
+}
